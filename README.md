@@ -113,7 +113,7 @@
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/expense-tracker.git
+git clone https://github.com/MaNali07d/expense-tracker.git
 
 # 2. Navigate into the project folder
 cd expense-tracker
